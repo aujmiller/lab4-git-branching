@@ -15,6 +15,7 @@ def left_path():
 
 def right_path():
     print("You walk right and encounter a talking squirrel who challenges you to a duel.")
+    print("The squirrel promises you power and riches beyond your wildest dreams if you can defeat his champion")
 
 def center_path():
     print("You walk down the center path and nothing notable happens. Pick a side centrist.")
