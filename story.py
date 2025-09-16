@@ -15,6 +15,8 @@ def left_path():
 
 def right_path():
     print("You walk right and encounter a talking squirrel who challenges you to a duel.")
+    print("The squirrel promises you power and riches beyond your wildest dreams if you can defeat his champion")
+    print("A knight in full armor steps before you. After a long and grueling battle, your weapon slices the head of the knight off. As the helmet comes crashing down, the mask comes off. It's your own face. What does this mean Master Yoda??")
 
 def center_path():
     print("You walk down the center path and nothing notable happens. Pick a side centrist.")

@@ -16,7 +16,7 @@ You will:
 
 - `main`: Original story starter
 - `hero-path`: _[Describe your changes here]_
-- `villain-path`: _[Describe your changes here]_
+- `villain-path`: The squirrel of temptation promises powers and riches to you in exchange for your efforts. There is more than meets the eye.
 
 ## Final Checklist
 
