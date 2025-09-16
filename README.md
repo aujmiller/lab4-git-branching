@@ -15,7 +15,7 @@ You will:
 ## Branch Summaries
 
 - `main`: Original story starter
-- `hero-path`: _[Describe your changes here]_
+- `hero-path`: You pull the sword out of the stone and use it to defend yourself against an evil goblin!
 - `villain-path`: _[Describe your changes here]_
 
 ## Final Checklist
