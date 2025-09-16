@@ -13,6 +13,7 @@ def intro():
 def left_path():
     print("You walk left and find a mysterious glowing sword stuck in a stone.")
     print("With your mighty strength, you pull the glowing sword out of the stone. Huzzah!")
+    print ("SURPRISE! A goblin jumps out at you, wielding a rusty dagger! He attempts to slice you open, but your cat-like reflexes are no match. With one clean stroke, you behead the goblin.")
 
 def right_path():
     print("You walk right and encounter a talking squirrel who challenges you to a duel.")
